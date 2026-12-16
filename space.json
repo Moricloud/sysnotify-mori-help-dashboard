@@ -1,0 +1,13 @@
+{
+  "description": "sysnotify 維運通知與 mori-help 客服信箱的每日摘要和事件趨勢儀表板。",
+  "entry": "client/dist/index.html",
+  "name": "sysnotify 與 mori-help 儀表板",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "sysnotify-yu-mori-help-yi-biao-ban",
+  "targets": [
+    "mobile",
+    "desktop",
+    "widget"
+  ]
+}
