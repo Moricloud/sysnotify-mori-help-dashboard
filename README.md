@@ -22,7 +22,7 @@
 
 ### CI 現況
 
-- 已建立最小 GitHub Actions workflow（`.github/workflows/ci.yml`）：驗證 JSON 設定檔有效性、禁止資料庫/密鑰檔進 repo。
+- 最小 GitHub Actions workflow（驗證 JSON 設定檔有效性、禁止資料庫/密鑰檔進 repo）已撰寫，但**尚未進 repo**：Muse GitHub App 目前沒有 workflows 權限，push `.github/workflows/ci.yml` 被 GitHub 以 403 拒絕。待 Tracy 在組織 App 安裝設定核准 workflows 權限後，再依 #2 補上。
 - **尚未建立** lint/typecheck/build CI。原因：`package.json` 的 `@hatch/space-sdk` 是 Muse 環境本機 `file:` 路徑依賴，GitHub runner 上不存在，`bun install` 會失敗，硬加只會得到永遠紅燈的假 CI。
 
 ### 未來接完整 CI/CD 需要什麼

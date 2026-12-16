@@ -30,7 +30,7 @@
 ## 4. CI/CD 現況與限制
 
 - 本 repo 只是 source 版本管理，push 不會自動部署到 Muse Space（部署流程見 README「部署架構與流程」）。
-- 目前 GitHub Actions 只做最小檢查（JSON 設定檔有效性、禁止資料庫/密鑰檔進 repo）。完整的 lint/typecheck/build CI 尚未建立，原因是 `@hatch/space-sdk` 目前是 Muse 環境本機 `file:` 依賴，GitHub runner 無法安裝；待 SDK 可由 registry 取得或 vendoring 後再補，屆時先建 issue 追蹤。
+- 最小 GitHub Actions 檢查（JSON 設定檔有效性、禁止資料庫/密鑰檔進 repo）已撰寫但尚未進 repo：Muse GitHub App 無 workflows 權限，push 被 403 拒絕，待組織核准該權限後依 CI/CD issue 補上。完整的 lint/typecheck/build CI 尚未建立，原因是 `@hatch/space-sdk` 目前是 Muse 環境本機 `file:` 依賴，GitHub runner 無法安裝；待 SDK 可由 registry 取得或 vendoring 後再補，屆時先建 issue 追蹤。
 - CI workflow 本身的修改同樣先 issue、commit 引用 issue。
 
 ## 5. 同步方向
